@@ -21,7 +21,7 @@ export default function AIChat({ context }: AIChatProps) {
     {
       role: 'assistant',
       content:
-        "Hello! I'm your AlingAI clinical assistant. I can help with treatment planning, case analysis, and clinical decisions. How can I help you today?",
+        "Hello! I am your AlingAI clinical assistant. I can help with treatment planning, case analysis, and clinical decisions. How can I help you today?",
     },
   ])
   const [input, setInput] = useState('')

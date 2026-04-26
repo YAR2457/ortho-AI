@@ -51,7 +51,7 @@ export default function Login() {
           {error && <p className="error">{error}</p>}
           <button type="submit" className="button primary">Login</button>
         </form>
-        <p>Don't have an account? <a href="/signup">Sign up</a></p>
+        <p>Don&apos;t have an account? <a href="/signup">Sign up</a></p>
       </div>
     </main>
   )
