@@ -1,0 +1,7 @@
+Flask==2.3.3
+flask-cors==4.0.0
+pillow==10.0.0
+flask-jwt-extended==4.5.3
+werkzeug==2.3.7
+anthropic>=0.40.0
+reportlab>=4.0.0
